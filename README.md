@@ -1,0 +1,2 @@
+# looksmax-bot
+Public
